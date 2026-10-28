@@ -34,6 +34,6 @@ description_updated = '2026-08-25'
 # camera-solver owns robust VP direction fusion; camera supplies the public K type.
 # skeleton / vis-2d remain transitive via hjlib-smpl; NOT declared directly here.
 hjlib-camera = { path = '../hjlib-camera', commit = "3cf3bd9b326fd7ea87657d5e50948b4ef33cdd05" }
-hjlib-camera-solver = { path = '../hjlib-camera-solver', commit = "a3f9a08dd7cc98214be738eb47f3b4ebb5a5122c" }
+hjlib-camera-solver = { path = '../hjlib-camera-solver', commit = "dfc41bd978b66cf21f7fb354022b70130cf3b9a4" }
 hjlib-geometry = { path = '../hjlib-geometry', commit = "fe0d1a4fdff7ea7b9341218891b042aa9d30f7c3" }
 hjlib-smpl = { path = '../hjlib-smpl', commit = "fa3a99bea490353f04e6426030ab278cf1a93cec" }
