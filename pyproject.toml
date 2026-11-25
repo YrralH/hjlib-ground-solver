@@ -33,7 +33,7 @@ description_updated = '2026-08-25'
 #   get_2d_torso_center_from_2d_joint).
 # camera-solver owns robust VP direction fusion; camera supplies the public K type.
 # skeleton / vis-2d remain transitive via hjlib-smpl; NOT declared directly here.
-hjlib-camera = { path = '../hjlib-camera', commit = "3cf3bd9b326fd7ea87657d5e50948b4ef33cdd05" }
-hjlib-camera-solver = { path = '../hjlib-camera-solver', commit = "4d9272c49bd0ed95020df873fe4bd17540c56a71" }
-hjlib-geometry = { path = '../hjlib-geometry', commit = "3eeceb54efbb4032dbac5ccd4bca2e3b5db551f6" }
-hjlib-smpl = { path = '../hjlib-smpl', commit = "7f89670d75f2d7e0f3257a013b057abcf0e70ad9" }
+hjlib-camera = { path = '../hjlib-camera', commit = "0e93ad1cfb76636361b8eeedd782829829aa9c3e" }
+hjlib-camera-solver = { path = '../hjlib-camera-solver', commit = "971d786166a45cec124edd76d33652186a6419c2" }
+hjlib-geometry = { path = '../hjlib-geometry', commit = "1cd852709bd79289927427d1b61c58b05929fd72" }
+hjlib-smpl = { path = '../hjlib-smpl', commit = "7ef0e258be4c237a2025a79198b6613194c70013" }
