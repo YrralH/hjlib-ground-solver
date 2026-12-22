@@ -36,4 +36,4 @@ description_updated = '2026-08-25'
 hjlib-camera = { path = '../hjlib-camera', commit = "ec79a52d6ebdbceb852c419ee022822a925a8cec" }
 hjlib-camera-solver = { path = '../hjlib-camera-solver', commit = "114a025568957f3ed0e9acf8017b07b00c53b6b0" }
 hjlib-geometry = { path = '../hjlib-geometry', commit = "54796e654c02c18c754846d7026b84efca8cf04c" }
-hjlib-smpl = { path = '../hjlib-smpl', commit = "b4781af9d9e14af833a37712c0ee32e5cfe971da" }
+hjlib-smpl = { path = '../hjlib-smpl', commit = "d0f620e53dc5c56af3c9d6fbdfa92f4f6107bc7d" }
